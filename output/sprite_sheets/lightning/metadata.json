@@ -1,0 +1,112 @@
+{
+  "source": "C:\\Users\\dhruv\\OneDrive\\Desktop\\VFX_Manager\\assets\\spritesheets\\lightning.png",
+  "original_width": 2048,
+  "original_height": 1684,
+  "rows": 4,
+  "columns": 4,
+  "total_frames": 16,
+  "frame_width": 512,
+  "frame_height": 421,
+  "frames": [
+    {
+      "number": 1,
+      "filename": "frame_001.png",
+      "row": 1,
+      "column": 1
+    },
+    {
+      "number": 2,
+      "filename": "frame_002.png",
+      "row": 1,
+      "column": 2
+    },
+    {
+      "number": 3,
+      "filename": "frame_003.png",
+      "row": 1,
+      "column": 3
+    },
+    {
+      "number": 4,
+      "filename": "frame_004.png",
+      "row": 1,
+      "column": 4
+    },
+    {
+      "number": 5,
+      "filename": "frame_005.png",
+      "row": 2,
+      "column": 1
+    },
+    {
+      "number": 6,
+      "filename": "frame_006.png",
+      "row": 2,
+      "column": 2
+    },
+    {
+      "number": 7,
+      "filename": "frame_007.png",
+      "row": 2,
+      "column": 3
+    },
+    {
+      "number": 8,
+      "filename": "frame_008.png",
+      "row": 2,
+      "column": 4
+    },
+    {
+      "number": 9,
+      "filename": "frame_009.png",
+      "row": 3,
+      "column": 1
+    },
+    {
+      "number": 10,
+      "filename": "frame_010.png",
+      "row": 3,
+      "column": 2
+    },
+    {
+      "number": 11,
+      "filename": "frame_011.png",
+      "row": 3,
+      "column": 3
+    },
+    {
+      "number": 12,
+      "filename": "frame_012.png",
+      "row": 3,
+      "column": 4
+    },
+    {
+      "number": 13,
+      "filename": "frame_013.png",
+      "row": 4,
+      "column": 1
+    },
+    {
+      "number": 14,
+      "filename": "frame_014.png",
+      "row": 4,
+      "column": 2
+    },
+    {
+      "number": 15,
+      "filename": "frame_015.png",
+      "row": 4,
+      "column": 3
+    },
+    {
+      "number": 16,
+      "filename": "frame_016.png",
+      "row": 4,
+      "column": 4
+    }
+  ],
+  "discarded_pixels": {
+    "right": 0,
+    "bottom": 0
+  }
+}

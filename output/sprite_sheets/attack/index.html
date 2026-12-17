@@ -1,0 +1,344 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>attack - Sprite Processor</title>
+
+<style>
+* { box-sizing: border-box; }
+
+body {
+    margin: 0;
+    padding: 30px;
+    background: #10121b;
+    color: white;
+    font-family: Arial, sans-serif;
+}
+
+h1 { margin-bottom: 5px; }
+
+.info {
+    color: #aab2cc;
+    margin-bottom: 25px;
+}
+
+.player {
+    background: #202438;
+    border: 1px solid #414968;
+    border-radius: 14px;
+    padding: 20px;
+    max-width: 450px;
+    margin-bottom: 35px;
+}
+
+#animation {
+    width: 100%;
+    aspect-ratio: 1;
+    object-fit: contain;
+    background-color: #080a10;
+    background-image:
+        linear-gradient(45deg, #24283a 25%, transparent 25%),
+        linear-gradient(-45deg, #24283a 25%, transparent 25%),
+        linear-gradient(45deg, transparent 75%, #24283a 75%),
+        linear-gradient(-45deg, transparent 75%, #24283a 75%);
+    background-size: 24px 24px;
+    background-position: 0 0, 0 12px, 12px -12px, -12px 0;
+    border-radius: 8px;
+}
+
+.controls {
+    display: flex;
+    gap: 12px;
+    align-items: center;
+    margin-top: 15px;
+    flex-wrap: wrap;
+}
+
+button, input {
+    cursor: pointer;
+}
+
+button {
+    background: #5965d8;
+    color: white;
+    border: 0;
+    padding: 9px 15px;
+    border-radius: 7px;
+}
+
+input {
+    accent-color: #818cf8;
+}
+
+.gallery {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(170px, 1fr));
+    gap: 16px;
+}
+
+.card {
+    background: #202438;
+    border: 1px solid #414968;
+    padding: 12px;
+    border-radius: 10px;
+}
+
+.preview {
+    background-color: #080a10;
+    background-image:
+        linear-gradient(45deg, #24283a 25%, transparent 25%),
+        linear-gradient(-45deg, #24283a 25%, transparent 25%),
+        linear-gradient(45deg, transparent 75%, #24283a 75%),
+        linear-gradient(-45deg, transparent 75%, #24283a 75%);
+    background-size: 20px 20px;
+    background-position: 0 0, 0 10px, 10px -10px, -10px 0;
+    border-radius: 7px;
+    display: grid;
+    place-items: center;
+    aspect-ratio: 1;
+}
+
+.preview img {
+    width: 100%;
+    height: 100%;
+    object-fit: contain;
+    image-rendering: pixelated;
+}
+
+.card h3 { margin-bottom: 5px; }
+
+.card p {
+    color: #aab2cc;
+    font-size: 13px;
+}
+
+a { color: #8eeaff; }
+</style>
+</head>
+
+<body>
+
+<h1>attack</h1>
+
+<p class="info">
+Original: 1005 × 1005px |
+Grid: 4 × 4 |
+Frames: 16 |
+Each frame: 251 × 251px
+</p>
+
+<section class="player">
+    <h2>Animation Preview</h2>
+    <img id="animation" src="" alt="Animation preview">
+
+    <div class="controls">
+        <button id="play">Pause</button>
+        <label>
+            FPS:
+            <input id="fps" type="range" min="1" max="30" value="12">
+            <span id="fpsValue">12</span>
+        </label>
+        <span id="frameCounter">Frame 1/16</span>
+    </div>
+</section>
+
+<h2>Extracted Frames</h2>
+<div class="gallery">
+        <article class="card">
+            <div class="preview">
+                <img src="frames/frame_001.png" alt="Frame 1">
+            </div>
+            <h3>Frame 001</h3>
+            <p>Row 1 · Column 1</p>
+            <a href="frames/frame_001.png" download>Download PNG</a>
+        </article>
+        
+        <article class="card">
+            <div class="preview">
+                <img src="frames/frame_002.png" alt="Frame 2">
+            </div>
+            <h3>Frame 002</h3>
+            <p>Row 1 · Column 2</p>
+            <a href="frames/frame_002.png" download>Download PNG</a>
+        </article>
+        
+        <article class="card">
+            <div class="preview">
+                <img src="frames/frame_003.png" alt="Frame 3">
+            </div>
+            <h3>Frame 003</h3>
+            <p>Row 1 · Column 3</p>
+            <a href="frames/frame_003.png" download>Download PNG</a>
+        </article>
+        
+        <article class="card">
+            <div class="preview">
+                <img src="frames/frame_004.png" alt="Frame 4">
+            </div>
+            <h3>Frame 004</h3>
+            <p>Row 1 · Column 4</p>
+            <a href="frames/frame_004.png" download>Download PNG</a>
+        </article>
+        
+        <article class="card">
+            <div class="preview">
+                <img src="frames/frame_005.png" alt="Frame 5">
+            </div>
+            <h3>Frame 005</h3>
+            <p>Row 2 · Column 1</p>
+            <a href="frames/frame_005.png" download>Download PNG</a>
+        </article>
+        
+        <article class="card">
+            <div class="preview">
+                <img src="frames/frame_006.png" alt="Frame 6">
+            </div>
+            <h3>Frame 006</h3>
+            <p>Row 2 · Column 2</p>
+            <a href="frames/frame_006.png" download>Download PNG</a>
+        </article>
+        
+        <article class="card">
+            <div class="preview">
+                <img src="frames/frame_007.png" alt="Frame 7">
+            </div>
+            <h3>Frame 007</h3>
+            <p>Row 2 · Column 3</p>
+            <a href="frames/frame_007.png" download>Download PNG</a>
+        </article>
+        
+        <article class="card">
+            <div class="preview">
+                <img src="frames/frame_008.png" alt="Frame 8">
+            </div>
+            <h3>Frame 008</h3>
+            <p>Row 2 · Column 4</p>
+            <a href="frames/frame_008.png" download>Download PNG</a>
+        </article>
+        
+        <article class="card">
+            <div class="preview">
+                <img src="frames/frame_009.png" alt="Frame 9">
+            </div>
+            <h3>Frame 009</h3>
+            <p>Row 3 · Column 1</p>
+            <a href="frames/frame_009.png" download>Download PNG</a>
+        </article>
+        
+        <article class="card">
+            <div class="preview">
+                <img src="frames/frame_010.png" alt="Frame 10">
+            </div>
+            <h3>Frame 010</h3>
+            <p>Row 3 · Column 2</p>
+            <a href="frames/frame_010.png" download>Download PNG</a>
+        </article>
+        
+        <article class="card">
+            <div class="preview">
+                <img src="frames/frame_011.png" alt="Frame 11">
+            </div>
+            <h3>Frame 011</h3>
+            <p>Row 3 · Column 3</p>
+            <a href="frames/frame_011.png" download>Download PNG</a>
+        </article>
+        
+        <article class="card">
+            <div class="preview">
+                <img src="frames/frame_012.png" alt="Frame 12">
+            </div>
+            <h3>Frame 012</h3>
+            <p>Row 3 · Column 4</p>
+            <a href="frames/frame_012.png" download>Download PNG</a>
+        </article>
+        
+        <article class="card">
+            <div class="preview">
+                <img src="frames/frame_013.png" alt="Frame 13">
+            </div>
+            <h3>Frame 013</h3>
+            <p>Row 4 · Column 1</p>
+            <a href="frames/frame_013.png" download>Download PNG</a>
+        </article>
+        
+        <article class="card">
+            <div class="preview">
+                <img src="frames/frame_014.png" alt="Frame 14">
+            </div>
+            <h3>Frame 014</h3>
+            <p>Row 4 · Column 2</p>
+            <a href="frames/frame_014.png" download>Download PNG</a>
+        </article>
+        
+        <article class="card">
+            <div class="preview">
+                <img src="frames/frame_015.png" alt="Frame 15">
+            </div>
+            <h3>Frame 015</h3>
+            <p>Row 4 · Column 3</p>
+            <a href="frames/frame_015.png" download>Download PNG</a>
+        </article>
+        
+        <article class="card">
+            <div class="preview">
+                <img src="frames/frame_016.png" alt="Frame 16">
+            </div>
+            <h3>Frame 016</h3>
+            <p>Row 4 · Column 4</p>
+            <a href="frames/frame_016.png" download>Download PNG</a>
+        </article>
+        </div>
+
+<script>
+const frames = ["frames/frame_001.png", "frames/frame_002.png", "frames/frame_003.png", "frames/frame_004.png", "frames/frame_005.png", "frames/frame_006.png", "frames/frame_007.png", "frames/frame_008.png", "frames/frame_009.png", "frames/frame_010.png", "frames/frame_011.png", "frames/frame_012.png", "frames/frame_013.png", "frames/frame_014.png", "frames/frame_015.png", "frames/frame_016.png"];
+const animation = document.getElementById("animation");
+const playButton = document.getElementById("play");
+const fpsSlider = document.getElementById("fps");
+const fpsValue = document.getElementById("fpsValue");
+const counter = document.getElementById("frameCounter");
+
+let currentFrame = 0;
+let playing = true;
+let lastTime = 0;
+
+function showFrame(index) {
+    currentFrame = index % frames.length;
+    animation.src = frames[currentFrame];
+    counter.textContent =
+        `Frame ${currentFrame + 1}/${frames.length}`;
+}
+
+frames.forEach(url => {
+    const image = new Image();
+    image.src = url;
+});
+
+function animate(timestamp) {
+    if (playing) {
+        const interval = 1000 / Number(fpsSlider.value);
+
+        if (timestamp - lastTime >= interval) {
+            showFrame(currentFrame + 1);
+            lastTime = timestamp;
+        }
+    }
+
+    requestAnimationFrame(animate);
+}
+
+playButton.addEventListener("click", () => {
+    playing = !playing;
+    playButton.textContent = playing ? "Pause" : "Play";
+});
+
+fpsSlider.addEventListener("input", () => {
+    fpsValue.textContent = fpsSlider.value;
+});
+
+showFrame(0);
+requestAnimationFrame(animate);
+</script>
+
+</body>
+</html>
