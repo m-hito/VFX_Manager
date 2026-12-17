@@ -395,3 +395,22 @@ The priority is to create effects that actually work inside Roblox Studio, rathe
 - [ ] Connect AI planner to the recipe library
 - [ ] Support multiple VFX archetypes
 - [ ] Export complete
+
+
+📌 Current Focus
+
+The immediate objective is to complete the first fully functional VFX pipeline:
+
+Spritesheet → Flipbook → 3D Composition → Roblox Studio
+
+The first target is an electric sword slash that combines a curved mesh, animated texture, sparks, and glow.
+
+Once that works, the same architecture can be reused for explosions, rings, beams, orbs, and other combat effects.
+
+<div align="center">
+
+⚡ Build Better VFX. With Less Effort.
+
+Automate. Compose. Create.
+
+</div>
